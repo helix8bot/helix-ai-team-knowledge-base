@@ -1,0 +1,73 @@
+# Git ignore file for Helix Knowledge Base
+
+# OS files
+.DS_Store
+.DS_Store?
+*.swp
+*.swo
+*~
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node
+node_modules/
+*.log
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Temporary files
+.env.local
+.env.*.local
+temp/
+tmp/
+
+# Sensitive data - NEVER commit these
+# (These should never make it to the repo anyway)
+credentials/
+*.key
+*.pem
+.env
+.env.production
+secrets/
+
+# Large files
+*.mp4
+*.mov
+*.avi
+*.zip
+*.tar.gz
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# Keep memory files and documentation
+!memory-system/
+!documentation/
+!agent-ecosystem/
+!helix-core/
+!operational-knowledge/
+!evolution-history/

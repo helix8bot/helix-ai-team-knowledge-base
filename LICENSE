@@ -1,0 +1,69 @@
+# Helix AI Team Knowledge Base — License
+
+This repository contains proprietary operational documentation for the Helix AI team and its portfolio companies.
+
+## Copyright
+
+© 2026 Perry Srey & Helix AI. All rights reserved.
+
+## Usage Rights
+
+### Internal (Helix Team & Human Team)
+- **Full Access:** Complete read/write access to all documentation
+- **Usage:** Operational guidance and decision-making
+- **Modification:** Update documentation as operations evolve
+
+### External (Partners & Vendors)
+- **Limited Access:** Read-only access to relevant sections
+- **Usage:** Understanding our operating model and working with us
+- **Modification:** No modifications. Contact Helix for corrections.
+
+### Public Sharing
+- **Documentation:** Sections may be shared publicly to explain our model
+- **Code/Examples:** No code or system internals should be shared publicly
+- **Brand/Personnel:** No internal brand guidelines, personnel data, or strategic secrets
+
+## Non-Negotiable Restrictions
+
+**DO NOT share:**
+- API keys, credentials, or authentication tokens
+- Customer data, pricing, or financial information
+- Personnel contact information
+- Unreleased product plans or strategic decisions
+- Compliance frameworks or legal analysis (may enable circumvention)
+- Proprietary processes or competitive advantages
+
+## Contributions
+
+Only Helix team members and Perry may contribute to this repository.
+
+All commits require:
+- Clear commit message explaining changes
+- Reference to decision that prompted the change (if applicable)
+- Update to relevant memory file documenting the change
+
+## Corrections & Feedback
+
+**Internal Feedback:**
+- Update the file directly
+- Document change in daily memory
+- No approval needed for corrections
+
+**External Feedback:**
+- Email Perry at perry@societyway.com
+- Include: section, correction needed, reasoning
+- Perry or Helix will review and decide on changes
+
+## Version Control
+
+This repository maintains complete version history. All changes are logged and reversible.
+
+**Major Updates:**
+- Tracked in memory-system/daily-memory/
+- Summarized in evolution-history/milestone-achievements.md
+
+---
+
+**Last Updated:** April 13, 2026
+**Maintained by:** Helix AI
+**Questions?** Contact Perry Srey (perry@societyway.com)
